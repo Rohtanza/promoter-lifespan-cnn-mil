@@ -1,0 +1,41 @@
+# Generated data (too large for Git)
+*.npy
+*.fa
+*.bed
+*.zip
+*.memmap
+
+# Model checkpoints
+*.pt
+*.pth
+
+# Generated outputs
+reports/
+artifacts/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
